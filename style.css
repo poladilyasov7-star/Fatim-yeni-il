@@ -8,7 +8,7 @@ button{font:500 1.3rem 'Playfair Display',serif;color:#fff;background:#e3064f;bo
 .heart{font-size:8rem;animation:beat 1s infinite;filter:drop-shadow(0 0 40px #ff5b8a)}
 .arrow{position:absolute;font-size:3rem;left:-20%;top:75%}
 .on .arrow{animation:shoot 1.2s 2.4s ease-in forwards}
-#s2{background:radial-gradient(circle at 20% 40%,#ff4d86,#e3064f 60%,#b8003c);color:#fff4ee}
+#s2{perspective:700px;color:#fff4ee}
 h1{font-weight:900;font-size:clamp(2.4rem,11vw,5rem);line-height:1.15}
 .on h1{animation:rise 1.4s both}
 #s3{justify-content:flex-end}
@@ -29,3 +29,13 @@ h3{font-size:1.6rem}
 @keyframes beat{50%{transform:scale(1.1)}}
 @keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
 @keyframes shoot{to{left:44%;top:46%}}
+#gl{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+body{transition:background-color .8s}
+body[data-s=s2]{background:#d5044a}
+#s1{justify-content:flex-start;padding-top:12vh}
+#s3{padding-bottom:2vh}
+h1{text-shadow:1px 1px #a80039,2px 2px #a80039,3px 3px #a80039,4px 4px #97002f,5px 5px #97002f,6px 6px #97002f,10px 18px 24px #0006}
+.on h1{animation:flip 1.6s both,sway 3s 1.6s ease-in-out infinite alternate}
+@keyframes flip{from{opacity:0;transform:rotateX(90deg) translateZ(-300px)}to{opacity:1;transform:none}}
+@keyframes sway{from{transform:none}to{transform:rotateY(14deg) rotateX(6deg)}}
+#s4{background:#fdeee4d9}
